@@ -1,10 +1,7 @@
----
 Miller Center Presidential Speeches
 ---
 
 # Immigration in American Presidential Speeches
-
-### An analysis of presidential speeches from the Civil War to the present day.
 
 **COMPSS 211A — Final Research Project**
 
@@ -34,7 +31,7 @@ This research also contributes to our understanding of political communication, 
 
 **How has the topic of immigration varied across different presidential terms, from the Civil War to today?**
 
-We investigate this question by examining:
+We investigated this question by examining:
 
 - How immigration-related rhetoric has changed over time.
 - Which types of presidential speeches contain welcoming or restrictive immigration rhetoric.
@@ -216,7 +213,6 @@ Since we reached approximately 95% accuracy during testing, there may also be sp
 ### Possible Future Research
 
 If we were to continue this research, we could manually review more speeches to better understand their historical context and improve the accuracy of the LLM labeling.
-
 We could also take a closer look at the historical events and immigration policies that may have influenced the way presidents discussed immigration throughout their terms.
 
 
@@ -234,14 +230,6 @@ We could also take a closer look at the historical events and immigration polici
 **Project Repository**
 
 [COMPSS 211A — Miller-211A](https://github.com/vhnguyen4/Miller-211A)
-
-**Research Tools**
-
-- Python
-- Pandas
-- NumPy
-- Plotnine
-- Gemini LLM
 
 ---
 
