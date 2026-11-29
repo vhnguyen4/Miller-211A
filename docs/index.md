@@ -4,7 +4,7 @@ Miller Center Presidential Speeches
 
 # Immigration in American Presidential Speeches
 
-### An analysis of presidential speeches, focusing on those during the Civil War to present day.
+### An analysis of presidential speeches from the Civil War to the present day.
 
 **COMPSS 211A — Final Research Project**
 
@@ -76,8 +76,6 @@ The LLM was instructed to assign one of the following five labels:
 
 The LLM was also instructed to provide a short, one-sentence explanation for each classification.
 
-After the LLM completed its labeling, we conducted exploratory data analysis to examine our findings.
-
 The final labeled dataset contained four of the five possible classifications, with no speeches labeled as unclear.
 
 **Methodology source:** [LLM Classification Notebook](https://github.com/vhnguyen4/Miller-211A/blob/main/ai_junk/gemini_fullrun.ipynb)
@@ -105,15 +103,10 @@ After using the LLM to classify the presidential speeches, we found that most of
 
 *Figure 1. Immigration Speeches by LLM Label*
 
-| Classification | Number of Speeches |
-| --- | ---: |
-| Not Relevant | 848 |
-| Restrictive | 101 |
-| Welcoming | 85 |
-| Neutral | 25 |
-| Total | 1,059 |
 
 Out of the 1,059 presidential speeches, 101 were classified as restrictive, 85 as welcoming, and 25 as neutral. The remaining 848 speeches were classified as not relevant to immigration.
+
+
 
 ### Finding 2: Immigration Rhetoric Over Time
 
@@ -203,7 +196,7 @@ The first major rise occurred shortly before 1900 and around the time of World W
 
 The distribution then declines before rising again around the 2000s. This more recent period includes events such as 9/11 and the presidencies of Barack Obama, Donald Trump, and Joe Biden.
 
-Both welcoming and restrictive speeches were especially prominent during the 2010s and 2020s. Barack Obama and Joe Biden were among the presidents with the most welcoming speeches, while Donald Trump had the most restrictive speeches, as shown in the stacked bar chart.
+Barack Obama and Joe Biden were among the presidents with the most welcoming speeches, while Donald Trump had the most restrictive speeches, as shown in the tables and chart above.
 
 ---
 
