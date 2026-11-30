@@ -97,7 +97,7 @@ A manually labeled set of speeches was used to help develop and evaluate the pro
 After using the LLM to classify the presidential speeches, we found that most of the speeches were not relevant to immigration. Among the speeches related to immigration, more were classified as restrictive than welcoming.
 
 
-
+![Immigration Speeches by LLM Label](images/classification.png)
 *Figure 1. Immigration Speeches by LLM Label*
 
 Out of the 1,059 presidential speeches, 845 were from 1861—the start of Abraham Lincoln’s presidency—and onwards. Of these speeches, 93 were classified as restrictive, 74 as welcoming, and 20 as neutral; the remaining 658 speeches were classified as irrelevant to immigration.
@@ -109,7 +109,7 @@ Out of the 1,059 presidential speeches, 845 were from 1861—the start of Abraha
 We also wanted to see which types of presidential speeches contained the most welcoming and restrictive language surrounding immigration.
 
 
-
+![Restrictive vs. Welcoming Speeches by Type](images/speech_types.png)
 *Figure 2. Restrictive vs. Welcoming Speeches by Type*
 
 | Speech Type | Restrictive | Welcoming |
@@ -137,7 +137,7 @@ To better understand how immigration has been viewed throughout American history
 
 #### Distribution Across Time
  
-
+![Distribution of Restrictive vs. Welcoming Speeches Over Time](images/density.png)
 *Figure 3. Distribution of Restrictive vs. Welcoming Speeches Over Time (1861-2026)
 
 This graph shows how restrictive and welcoming speeches were distributed across different years. The peaks identify periods where speeches of each classification were more concentrated.
@@ -145,7 +145,7 @@ This graph shows how restrictive and welcoming speeches were distributed across 
 We also compared the number of restrictive and welcoming speeches by decade.
 
 
-
+![Restrictive vs. Welcoming Speeches by Decade](images/decades.png)
 *Figure 4. Restrictive vs. Welcoming Speeches by Decade*
 
 The number of welcoming and restrictive speeches varies across decades, with it being predominantly restrictive in the later half of the 19th century to the beginning half of the 20th; this is then switched to welcoming in the latter half into the 21st century, though there was still an increase in restrictive rhetoric in the beginning of the 2020s.
@@ -153,7 +153,7 @@ The number of welcoming and restrictive speeches varies across decades, with it 
 This is further illustrated by the following graph, where the number of restrictive speeches bulged around the beginning of the 20th century, narrowed in the mid-1900s, and increased again in 2020; this is juxtaposed with the number of welcoming speeches, which remained relatively low (or narrow) until the mid-1900s, where it began to bulge.
 
 
-
+![Distribution of Welcoming vs. Restrictive Immigration Speeches Over Time](images/violin.png)
 *Figure 5. Distribution of Welcoming vs. Restrictive Immigration Speeches Over Time (1861-2026)*
 
 #### Presidents With The Most Restrictive Speeches
@@ -161,13 +161,13 @@ This is further illustrated by the following graph, where the number of restrict
 To specify how immigration was discussed across different presidential terms, we compared restrictive and welcoming speeches by each president.
 
 
-
+![Restrictive and Welcoming Speeches by Presidency](images/presidency_counts.png)
 *Figure 6. Restrictive and Welcoming Speeches by Presidency*
 
 This graph illustrates how immigration did not become a consistently major point of discussion until the late 1990s, starting with Bill Clinton. Interestingly, there were no major spikes in presidential discussion of immigration when major legislation like the 1917 Immigration Act and the 1965 Immigration and Nationality Act were passed (the former during Woodrow Wilson’s presidency, and the latter during Lyndon B. Johnson’s presidency).
 
 
-
+![Percentage of Restrictive vs. Welcoming Speeches by President](images/presidents.png)
 *Figure 7. Percentage of Restrictive vs. Welcoming Speeches by President*
 
 Beyond looking at the number of welcoming or restrictive speeches, we also looked at the proportion of speeches. We see that of the 26 presidents who discussed immigration in their speeches, seven were restrictive throughout their presidencies, whereas six were more welcoming; the other 13 had mixed views to varying degrees.
