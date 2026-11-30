@@ -156,7 +156,8 @@ This is further illustrated by the following graph, where the number of restrict
 ![Distribution of Welcoming vs. Restrictive Immigration Speeches Over Time](images/violin.png)
 *Figure 5. Distribution of Welcoming vs. Restrictive Immigration Speeches Over Time (1861-2026)*
 
-#### Presidents With The Most Restrictive Speeches
+
+#### Distribution Across Presidential Terms
 
 To specify how immigration was discussed across different presidential terms, we compared restrictive and welcoming speeches by each president.
 
