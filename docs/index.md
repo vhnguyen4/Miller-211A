@@ -138,7 +138,7 @@ To better understand how immigration has been viewed throughout American history
 #### Distribution Across Time
  
 ![Distribution of Restrictive vs. Welcoming Speeches Over Time](images/density.png)
-*Figure 3. Distribution of Restrictive vs. Welcoming Speeches Over Time (1861-2026)
+*Figure 3. Distribution of Restrictive vs. Welcoming Speeches Over Time (1861-2026)*
 
 This graph shows how restrictive and welcoming speeches were distributed across different years. The peaks identify periods where speeches of each classification were more concentrated.
 
@@ -223,7 +223,7 @@ Although we used a hand-validated list to help with the LLM labeling process, we
 
 ### Possible Future Research
 
-If we were to continue this research, we could manually review more speeches to better understand their historical context and improve the accuracy of the LLM labeling.We could also take a closer look at the historical events and immigration policies that may have influenced the way presidents discussed immigration throughout their terms.
+If we were to continue this research, we could manually review more speeches to better understand their historical context and improve the accuracy of the LLM labeling. We could also take a closer look at the historical events and immigration policies that may have influenced the way presidents discussed immigration throughout their terms.
 
 ---
 
